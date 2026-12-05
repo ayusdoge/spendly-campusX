@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy - Spendly{% endblock %}
+
+{% block content %}
+<section class="terms-page">
+    <div class="terms-header">
+        <div class="hero-badge">Legal</div>
+        <h1 class="terms-title">Privacy Policy</h1>
+        <p class="terms-updated">Last updated: December 5, 2026</p>
+    </div>
+
+    <div class="terms-card">
+        <section class="terms-section">
+            <h2 class="terms-section-heading">1. Data We Collect</h2>
+            <p>When you use Spendly, we collect the information you provide directly, such as your account details (name, email address) and the personal expense entries you log (amounts, categories, dates, and descriptions).</p>
+        </section>
+
+        <section class="terms-section">
+            <h2 class="terms-section-heading">2. How We Use Your Data</h2>
+            <p>We use your data solely to operate, maintain, and improve Spendly—allowing you to record expenses, view spending summaries, and manage your personal finances. We do not sell or rent your personal financial data to third parties.</p>
+        </section>
+
+        <section class="terms-section">
+            <h2 class="terms-section-heading">3. Data Storage</h2>
+            <p>Your account and expense records are stored securely so you can access your financial history across sessions. You are responsible for keeping your login credentials confidential, and we take reasonable measures to protect your stored information from unauthorized access.</p>
+        </section>
+
+        <section class="terms-section">
+            <h2 class="terms-section-heading">4. Third-Party Services</h2>
+            <p>Spendly may rely on essential third-party infrastructure providers (such as hosting or font delivery services) to run the application. These providers only process the minimal technical information required to deliver the service and are not permitted to use your expense data for their own purposes.</p>
+        </section>
+
+        <section class="terms-section">
+            <h2 class="terms-section-heading">5. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy or how your data is handled, please reach out to us through the Spendly support channels. We may update this policy periodically and will reflect any changes on this page.</p>
+        </section>
+
+        <div class="terms-footer-note">
+            <span>Your privacy matters to us.</span>
+            <a href="{{ url_for('landing') }}" class="btn-ghost">Back to home</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
